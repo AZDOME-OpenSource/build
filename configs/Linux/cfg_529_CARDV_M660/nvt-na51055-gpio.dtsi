@@ -1,0 +1,18 @@
+&top {
+
+
+/*dgpio10{gpio_config = <D_GPIO(10) 0>;};*/ // BL ON -> pwm
+lgpio4{gpio_config = <L_GPIO(4) 1>;};   // wifi pwr
+lgpio1{gpio_config = <L_GPIO(2) 1>;};   // wifi shutdown
+lgpio0{gpio_config = <L_GPIO(0) 1>;};   // LCD ON
+dgpio0{gpio_config = <D_GPIO(9) 1>;};   // TP POWER
+dgpio8{gpio_config = <D_GPIO(8) 1>;};   //APAMP_EN
+lgpio6{gpio_config = <L_GPIO(6) 1>;};   // BLUE_LED
+lgpio7{gpio_config = <L_GPIO(7) 0>;};   // RED_LED
+lgpio24{gpio_config = <L_GPIO(24) 0>;};	//battery off
+lgpio23{gpio_config = <L_GPIO(23) 1>;}; //BT_RET_EN
+lgpio19{gpio_config = <L_GPIO(19) 1>;};   //BT_WAKE
+lgpio8{gpio_config = <L_GPIO(8) 1>;};   // GPS_EN
+lgpio16{gpio_config = <L_GPIO(16) 1>;};   // AHD LED
+lgpio17{gpio_config = <L_GPIO(17) 1>;};   // AHD LED
+};

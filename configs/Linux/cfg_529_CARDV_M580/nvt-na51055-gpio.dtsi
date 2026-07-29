@@ -1,0 +1,16 @@
+&top {
+
+
+lgpio15{gpio_config = <L_GPIO(15) 1>;}; //wifi power en
+lgpio13{gpio_config = <L_GPIO(13) 1>;}; //wifi shutdown
+
+lgpio6{gpio_config = <L_GPIO(6) 1>;}; //gps en
+pgpio6{gpio_config = <P_GPIO(6) 1>;};	//APAMP en
+
+pgpio15{gpio_config = <P_GPIO(15) 1>;};	// red led
+dgpio1{gpio_config = <D_GPIO(1) 0>;}; //blue led 0 On	
+cgpio6{gpio_config = <C_GPIO(6) 1>;};	// red led 2
+cgpio4{gpio_config = <C_GPIO(4) 0>;}; //blue led 2	
+dgpio10{gpio_config = <D_GPIO(10) 0>;}; //usb switch 1 for ahd
+sgpio3{gpio_config = <S_GPIO(3) 0>;}; //AHD reset	
+};
